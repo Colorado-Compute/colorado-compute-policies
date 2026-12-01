@@ -33,6 +33,7 @@ flowchart LR
 ### Exploratory Structural & Tax Briefs
 
 - [`policies/governance_and_rectangular_districts.md`](policies/governance_and_rectangular_districts.md): Federal direct-election models, branch term limits research, and Colorado 8-district rectangular partitioning (`2020 Census PL 94-171`).
+- [`policies/voter_first_elections_and_primaries.md`](policies/voter_first_elections_and_primaries.md): All-candidate open primaries (`1` ballot), `Final Four` ranked-choice voting, Vote at Home (`100%`), and `12`-member commission certification of `90°` rectangular districts.
 - [`policies/one_tax_on_land.md`](policies/one_tax_on_land.md): Domicile-neutral Land Value Tax proposal replacing income, corporate, sales, and building taxes.
 
 ## License & Legal Notice
