@@ -1,80 +1,55 @@
 # Solar-Aligned Calendar Reform ("Colorado Solar Calendar")
 
-**Policy Status:** Exploratory Open-Source Reform Proposal (2026-12-01).
+**Policy Status:** Locked Working Draft Specification (2026-12-01).
 
-## Why Replace the Gregorian Calendar
+## 1. Locked Specification (Zero Ranges)
 
-Humanity plans global energy, compute, and civic budgets on a calendar broken by ancient Roman politics and misaligned math:
-
-1. **Arbitrary January 1 Start:** The Roman Senate shifted consul inaugurations to January 1 in **153 BCE** during military campaigns in Hispania, anchoring civil New Year ~11 days after the Winter Solstice rather than at a natural astronomical marker.
-2. **Roman Emperor Vanity Months:** Rome renamed *Quintilis* (5th month) to **July** (*Iulius*) in **44 BCE** for dictator Julius Caesar, and renamed *Sextilis* (6th month) to **August** (*Augustus*) in **8 BCE** for Emperor Augustus.
-3. **Misaligned Latin Number Names:** Shifting New Year back to January displaced *septem* (7) to **September (9)**, *octo* (8) to **October (10)**, *novem* (9) to **November (11)**, and *decem* (10) to **December (12)**.
-4. **Erratic Lengths and Grid Friction:** Chaotic month lengths (`31, 28/29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31`) distort monthly payroll, solar generation telemetry, and billing comparisons by up to 10.7% between February and March.
+| Parameter | Locked Value | Reasoned Grounding |
+|---|---|---|
+| **Year Start (`Day 1`)** | **Northward (Spring) Equinox** on `105°W` Mountain Standard Time meridian | Anchors civil year to astronomical spring equinox (`2026-03-20`), ending Rome's `153 BCE` January 1 consul shift. |
+| **Months per Year** | **`12`** (`3` months per season) | Matches `30°` solar arc and `29.53`-day lunar rhythm while preserving clean halves, thirds, and quarters (`13` prime fails quarters). |
+| **Days per Workweek** | **`7`** (Monday through Sunday) | Aligns whole weeks directly into every month so every single month begins cleanly on Monday (`Day 1`) with `0` split weeks. |
+| **Workweeks per Year** | **`50`** (`350` days, `25` exact bi-weekly pay periods) | Because `gcd(93, 93, 90, 89) = 1` and `89` is prime, `[13, 13, 12, 12]` whole weeks is the mathematical whole-week fit inside true seasons (`92.75d, 93.65d, 89.85d, 88.99d`, NOAA/USNO). |
+| **Cardinal Reset Days** | **`15` days** common year (`365d`) / **`16` days** leap year (`366d`) | `[+2d Summer Solstice, +2d Autumn Equinox (+3d leap), +6d Winter Solstice Holiday, +5d Spring Equinox Renewal]` keeps solstice drift within **`0.40 days`** across the four seasonal resets outside the `50` workweeks. |
+| **Month Naming Standard** | **`M01 Spring 1 (Sp1)` through `M12 Winter 3 (Wi3)`** | Pure seasonal index removes Roman dictators and emperors (July `44 BCE`, August `8 BCE`) and fixes the `+2` number mismatch (*Septem* = 7 -> `Sep 9` through *Decem* = 10 -> `Dec 12`). |
 
 ---
 
-## Orbital Physics: Why Months Follow `31 / 30 / 29`
+## 2. Exact 12-Month & Seasonal Reset Schedule (`2026` Verified on `105°W`)
 
-Under **Kepler's Second Law** (equal areas in equal times on an elliptical orbit), Earth moves fastest near January perihelion and slowest near July aphelion. Northern Hemisphere astronomical seasons therefore have unequal true durations (NOAA / USNO):
-
-- **Spring** (Vernal Equinox to Summer Solstice): **`~92.75 days`**
-- **Summer** (Summer Solstice to Autumn Equinox): **`~93.65 days`**
-- **Autumn** (Autumn Equinox to Winter Solstice): **`~89.85 days`**
-- **Winter** (Winter Solstice to Vernal Equinox): **`~88.99 days`**
-
-A calendar built directly on Earth's true orbital speed assigns **31 days** to Months 1 to 6 (`Spring + Summer = 186 days`), **30 days** to Months 7 to 11 (`Autumn + Early Winter`), and **29 days** (`30` in leap years) to Month 12 (`Late Winter`), matching the mathematical structure of the **Solar Hijri (equinox) calendar** (`365.24219852` days mean cycle, avoiding the Gregorian calendar's `~1 day per 3,300 years` tropical drift).
-
-### Verified 2026 Astronomical Alignment (`105°W` Mountain Meridian)
-
-| Astronomical Event | Gregorian Date (MDT/MST) | Day of Solar Year | Colorado Solar Date (12-Mo Exact) |
+| Block | Weeks / Days | 2026 Gregorian Span | Cardinal Marker & Orbital Accuracy |
 |---|---|---|---|
-| **Spring Equinox (Year Start)** | `2026-03-20` | **Day 1** | **Month 1, Day 1** (Spring 1) |
-| **Summer Solstice** | `2026-06-21` | **Day 94** | **Month 4, Day 1** (Summer 1) |
-| **Autumn Equinox** | `2026-09-22` | **Day 187** | **Month 7, Day 1** (Autumn 1) |
-| **Policy Reference Date (Today)** | `2026-12-01` | **Day 257** | **Month 9, Day 11** (Late Autumn) |
-| **Winter Solstice** | `2026-12-21` | **Day 277** | **Month 10, Day 1** (Winter 1) |
-| **Next Spring Equinox** | `2027-03-20` | **Day 1 (Next Year)** | **Next Year, Month 1, Day 1** |
+| **`M01` Spring 1 (`Sp1`)** | `4 wks` (`28d`) | `2026-03-20` to `2026-04-16` | **Spring Equinox (`2026-03-20`) = Day 1, Monday** |
+| **`M02` Spring 2 (`Sp2`)** | `5 wks` (`35d`) | `2026-04-17` to `2026-05-21` | Peak Northern Spring (`5`-week mid-quarter expansion) |
+| **`M03` Spring 3 (`Sp3`)** | `4 wks` (`28d`) | `2026-05-22` to `2026-06-18` | Completes `13` Spring workweeks (`91d`) |
+| **Summer Solstice Reset** | **`2` Reset Days** | `2026-06-19` to `2026-06-20` | Closes Spring at **`93d`** vs `92.75d` real (`+0.25d` offset) |
+| **`M04` Summer 1 (`Su1`)** | `4 wks` (`28d`) | `2026-06-21` to `2026-07-18` | **Summer Solstice (`2026-06-21`) = M04 Day 1, Monday** |
+| **`M05` Summer 2 (`Su2`)** | `5 wks` (`35d`) | `2026-07-19` to `2026-08-22` | Earth near July aphelion (slowest orbital motion) |
+| **`M06` Summer 3 (`Su3`)** | `4 wks` (`28d`) | `2026-08-23` to `2026-09-19` | Completes `13` Summer workweeks (`91d`) |
+| **Autumn Equinox Reset** | **`2` Reset Days** (`3` leap) | `2026-09-20` to `2026-09-21` | Closes Summer at **`93d`** (`94d` leap) vs `93.65d` real (`-0.40d` cum) |
+| **`M07` Autumn 1 (`Au1`)** | `4 wks` (`28d`) | `2026-09-22` to `2026-10-19` | **Autumn Equinox (`2026-09-22`) = M07 Day 1, Monday** |
+| **`M08` Autumn 2 (`Au2`)** | `4 wks` (`28d`) | `2026-10-20` to `2026-11-16` | Uniform `28`-day month cadence begins for short half |
+| **`M09` Autumn 3 (`Au3`)** | `4 wks` (`28d`) | `2026-11-17` to `2026-12-14` | **`2026-12-01` = Day 257 (`M09 Autumn 3, Day 15, Monday, Wk 3`)** |
+| **Winter Solstice Holiday** | **`6` Reset Days** | `2026-12-15` to `2026-12-20` | Closes Autumn at **`90d`** vs `89.85d` real (`-0.25d` cum) |
+| **`M10` Winter 1 (`Wi1`)** | `4 wks` (`28d`) | `2026-12-21` to `2027-01-17` | **Winter Solstice (`2026-12-21`) = M10 Day 1, Monday** |
+| **`M11` Winter 2 (`Wi2`)** | `4 wks` (`28d`) | `2027-01-18` to `2027-02-14` | Earth near January perihelion (fastest orbital motion) |
+| **`M12` Winter 3 (`Wi3`)** | `4 wks` (`28d`) | `2027-02-15` to `2027-03-14` | Completes `12` Winter workweeks (`84d`) |
+| **Spring Equinox Renewal** | **`5` Reset Days** | `2027-03-15` to `2027-03-19` | Closes Winter at **`89d`** vs `88.99d` real (resets `2027-03-20` Day 1) |
 
 ---
 
-## Architecture Comparison (`3` Candidate Models)
+## 3. Why Alternative Calendar Designs Were Retired
 
-| Metric | **Model A: 12-Mo Solar Exact (Recommended)** | **Model B: 12-Mo Perpetual Leap-Week** *(Hanke-Henry / Symmetry454)* | **Model C: 13-Mo Fixed** *(Kodak IFC 1928 to 1989)* |
-|---|---|---|---|
-| **Month Lengths** | **`6 x 31d + 5 x 30d + 1 x 29/30d`** | `4 quarters of 30-30-31d` (or `28-35-28d`) + periodic 7d leap week | `13 x 28d` + 1 or 2 intercalary Year Days |
-| **Spring Equinox = Day 1** | **Yes (exact every year)** | Approximate (`+/- 3.5d` wobble) | No (only if Year Day floats) |
-| **Cardinal Solstice/Equinox Lock** | **Exact (M1, M4, M7, M10 Day 1)** | Drifts around cardinal points | Fractured across 13 months |
-| **Continuous 7-Day Week** | **Preserved** (zero Sabbath disruption) | **Preserved** | **Broken** (Year Day outside week, stalled UN 1955) |
-| **Equal Quarters / Halves / Thirds** | **Clean 12 months** (`3` months per season) | **Identical 91-day quarters** | **Broken** (prime `13` indivisible by `2, 3, 4`) |
-| **Best Use Case** | Solar telemetry, civic policy, astronomy | Fixed weekday payroll & school bells | Legacy internal accounting only |
+- **Unbroken 52-Week Leap-Week Models (*Hanke-Henry* / *Symmetry454*):** Avoid mid-year break days (`364d` + a `7`-day leap week roughly every `5.6` years), yet suffer `3.25d` base plus `+/- 3.5d` solstice drift off astronomical boundaries.
+- **13-Month Fixed Models (*Eastman Kodak* 1928 to 1989):** Create `13` equal `28`-day months (`364d` + Year Day), yet prime `13` breaks quarterly (`4`) and half-year (`2`) financial reporting.
+- **5-Day / 6-Day `360`-Day Circle (`12 x 30d` + `5` Aphelion Days):** Yields uniform `30`-day months (`5 x 6d` or `6 x 5d`), yet alters the global `7`-day week cadence and pushes Summer Solstice alignment out to `1.40d` drift in common years.
 
 ---
 
-## Emperor-Free Month Naming Options (`12` Months)
+## 4. Pragmatic 3-Phase Adoption Path (Zero Federal Disruption)
 
-Every candidate naming system strips Roman emperors and misaligned numerical roots in favor of common sense and seasonal clarity:
+Under **U.S. Const. Art. I, Sec. 8**, interstate banking, tax filing, and federal law remain on **ISO 8601 / Gregorian** timestamps. Colorado Compute advances additive open-source adoption:
 
-| # | Days (`2026`) | Season | **Option 1: Universal Solar (Default)** | **Option 2: Seasonal Index (Code/ISO)** | **Option 3: Colorado Mountain Cycle** |
-|---|---|---|---|---|---|
-| **1** | `31` (`Mar 20 -> Apr 19`) | Spring | **Vernal** | `Spring 1` (`Sp1`) | **Meltwater** |
-| **2** | `31` (`Apr 20 -> May 20`) | Spring | **Blossom** | `Spring 2` (`Sp2`) | **Lupine** |
-| **3** | `31` (`May 21 -> Jun 20`) | Spring | **Meadow** | `Spring 3` (`Sp3`) | **Foothill** |
-| **4** | `31` (`Jun 21 -> Jul 21`) | Summer | **Solis** | `Summer 1` (`Su1`) | **Highsun** |
-| **5** | `31` (`Jul 22 -> Aug 21`) | Summer | **Zenith** | `Summer 2` (`Su2`) | **Alpine** |
-| **6** | `31` (`Aug 22 -> Sep 21`) | Summer | **Amber** | `Summer 3` (`Su3`) | **Timberline** |
-| **7** | `30` (`Sep 22 -> Oct 21`) | Autumn | **Harvest** | `Autumn 1` (`Au1`) | **Aspen** |
-| **8** | `30` (`Oct 22 -> Nov 20`) | Autumn | **Ember** | `Autumn 2` (`Au2`) | **Orchard** |
-| **9** | `30` (`Nov 21 -> Dec 20`) | Autumn | **Frost** | `Autumn 3` (`Au3`) | **Alpenglow** |
-| **10** | `30` (`Dec 21 -> Jan 19`) | Winter | **Solstice** | `Winter 1` (`Wi1`) | **Powder** |
-| **11** | `30` (`Jan 20 -> Feb 18`) | Winter | **Crest** | `Winter 2` (`Wi2`) | **Glacier** |
-| **12** | `29/30` (`Feb 19 -> Mar 19`) | Winter | **Dawn** | `Winter 3` (`Wi3`) | **Thaw** |
-
----
-
-## Pragmatic 3-Phase Adoption Path (Zero Federal Disruption)
-
-Because interstate banking, tax filing, and federal statutes run on **ISO 8601 / Gregorian** timestamps (**U.S. Const. Art. I, Sec. 8**), Colorado Compute proposes additive, open-source adoption:
-
-1. **Phase 1: Open-Source Spec & Dual-Date Tooling (Immediate):** Publish deterministic `ISO 8601 <-> Colorado Solar` conversion utilities (`CC0-1.0 OR 0BSD`), reference the **National Laboratory of the Rockies (formerly NREL)** / USNO vernal equinox ephemeris on the **`105°W` Mountain Meridian**, and display live dual dates on `coloradocompute.org` telemetry dashboards.
-2. **Phase 2: 2027 Session Joint Resolution (Voluntary Civic Display):** Introduce a non-disruptive General Assembly joint resolution authorizing dual Gregorian/Solar stamps across State educational portals, STEM astronomy curricula, and solar-campus public telemetry while keeping ISO 8601 authoritative for contracts and court filings.
-3. **Phase 3: Global Standards Registration:** Submit a Unicode CLDR / IETF BCP 47 calendar extension tag (for example `u-ca-cosolar`) so browsers, phones, and open-weight AI models support native equinox-aligned formatting worldwide.
+1. **Phase 1: Open-Source Spec & Dual-Date Tooling (Immediate):** Publish deterministic `ISO 8601 <-> Colorado Solar` converters (`CC0-1.0 OR 0BSD`), anchored to the **National Laboratory of the Rockies (formerly NREL)** / USNO vernal equinox ephemeris on the **`105°W`** Mountain Meridian.
+2. **Phase 2: 2027 Session Joint Resolution (`HJR` Display Standard):** Authorize dual Gregorian and Colorado Solar stamps on State educational portals, STEM astronomy curricula, and public campus telemetry while keeping ISO 8601 authoritative for contracts and courts.
+3. **Phase 3: Global Standards Registration:** Submit Unicode CLDR / IETF BCP 47 calendar extension `u-ca-cosolar` for native browser, mobile, and open-weight model rendering.
