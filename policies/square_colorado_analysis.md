@@ -7,8 +7,8 @@ Under a spherical geometry check (`37.0°N` to `41.0°N`, `109.05°W` to `102.05
 | Region | Area Share | Latitude Band | Major Towns & Assets |
 |---|---|---|---|
 | **Square Colorado (Kept)** | **71.4%** | `37.0°N` to `41.0°N`, west of `104.05°W` | Fort Collins (`54.3 mi` W), Boulder (`64.6 mi` W), Golden (`62.2 mi` W), Denver (`49.9 mi` W), Watkins BESS (`29.6 mi` W), Colorado Springs (`41.5 mi` W), **Pueblo / Comanche (`28.8 mi` W)**, San Luis Valley Solar (`99.8 mi` W), Grand Junction Geothermal (`241.5 mi` W) |
-| **To Nebraska** | **7.1%** | `40.0°N` to `41.0°N`, east of `104.05°W` | Fort Morgan (`13.2 mi` E), Sterling (`44.2 mi` E), Canal Crossing Power Pathway zone |
-| **To Kansas** | **21.4%** | `37.0°N` to `40.0°N`, east of `104.05°W` | Limon (`19.2 mi` E), La Junta (`27.6 mi` E), Lamar (`77.7 mi` E), Burlington (`95.2 mi` E), Goose Creek & May Valley Power Pathway zones |
+| **To Nebraska** | **7.0%** | `40.0°N` to `41.0°N`, east of `104.05°W` | Fort Morgan (`13.2 mi` E), Sterling (`44.2 mi` E), Canal Crossing Power Pathway zone |
+| **To Kansas** | **21.6%** | `37.0°N` to `40.0°N`, east of `104.05°W` | Limon (`19.2 mi` E), La Junta (`27.6 mi` E), Lamar (`77.7 mi` E), Burlington (`95.2 mi` E), Goose Creek & May Valley Power Pathway zones |
 
 ## Necessity Audit: What Is Essential East of `104.05°W`?
 

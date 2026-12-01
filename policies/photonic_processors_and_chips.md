@@ -16,7 +16,9 @@
 | **Vescent** | Front Range | In-state optical interconnects scaling GPU clusters |
 | **Broadcom, Microchip & Entegris** | Fort Collins, Springs | Mature semiconductor design, fab operations, and `$600M` materials expansion |
 | **InnovaFlex** | Colorado | Only flexible-substrate foundry outside Asia |
-| **NVIDIA, AMD & Intel** | Boulder, Ft Collins, Longmont | Regional R&D, CPU/GPU architecture, and open-weight systems engineering (`29` CO establishments, `2,900+` chip jobs toward `6,000` by 2035, SIA) |
+| **NVIDIA, AMD & Intel** | Boulder, Ft Collins, Longmont | Regional R&D, CPU/GPU architecture, and open-weight systems engineering |
+
+- **Statewide Semiconductor Baseline & Goal:** Colorado holds `29` semiconductor establishments and `2,900+` chip jobs today (SIA), with a statewide target of `6,000` chip jobs by `2035`.
 
 ## Open-Source & Policy Commitments
 
