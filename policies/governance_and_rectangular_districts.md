@@ -1,65 +1,54 @@
 # Constitutional Governance, Direct Elections, Term Limits & Rectangular Districts
 
-**Policy Status:** Exploratory Structural Research Brief (2026-12-01).
+**Policy Status:** Locked Working Draft Specification (2026-12-01).
 
-Every institutional summary below attributes design rules and trade-offs directly to legal, economic, and empirical literature (read 2026-12-01).
-
----
-
-## 1. Direct Elections & Accountability Across Branches
-
-Under the U.S. Constitution (`Articles I, II, III`, `17th Amendment`) and the Federal Reserve Act (`Section 10`), the House and Senate are directly elected by voters, while the Presidency, Federal Judiciary, and Federal Reserve Board rely on indirect appointment or Electoral College mediation.
-
-| Institution | Current Selection Rule | Direct-Election Reform Model | Constitutional Path | Trade-Offs in Legal & Economic Literature |
-|---|---|---|---|---|
-| **House of Representatives** | Direct popular vote every 2 years (`Art. I, Sec. 2`). | Already directly elected. | Current law. | Short 2-year cycles maintain voter responsiveness, while scholars note near-continuous fundraising demands. |
-| **U.S. Senate** | Direct statewide popular vote every 6 years (`17th Amendment`, 1913, replacing state legislature appointment under `Art. I, Sec. 3`). | Already directly elected (`17th Amendment`). | Current law. | Direct election expanded voter accountability while reducing state-government institutional representation (`NPVIC / Constitutional Center` history). |
-| **Presidency** | Electoral College (`Art. II, Sec. 1, Cl. 2`), where 48 states + DC award winner-take-all electors. | National Popular Vote Interstate Compact (`NPVIC`, 270 EV threshold) or `Article V` direct popular vote amendment. | `Art. V` amendment (direct vote) or state-level compact under `Art. II, Sec. 1` (NPVIC, subject to `Compact Clause` debate). | **Arguments for direct vote / NPVIC (Brennan Center, ACS):** Every vote carries equal weight nationwide. **Arguments for Electoral College (Cato, Harvard Law):** Preserves federal state coalition building and limits nationwide recount disputes. |
-| **Federal Judiciary & Supreme Court** | Presidential nomination + Senate confirmation for `"good Behaviour"` (`Art. III, Sec. 1`). | National or regional nonpartisan public election, merit-retention vote (as in **Colorado's Missouri Plan**), or fixed staggered terms without life tenure. | **`Art. V` constitutional amendment** for direct judicial elections (`Art. III` vests judicial power in appointed judges during good behavior). | **Brennan Center / ABA / NYU Law Review empirical findings:** Contested state high-court elections increase campaign spending by interest groups and PACs (multi-million-dollar races). Retention ballots win `~98%` of the time, yet still show pre-election behavioral shifts on salient rulings (`Iowa 2010`), prompting debates between public accountability and impartial adjudication. |
-| **Federal Reserve Board & Chairs** | 7 Governors nominated by President + Senate confirmed to staggered nonrenewable `14-year` terms (`Section 10, Federal Reserve Act`); Chair/Vice Chair serve `4-year` leadership terms. | Direct national or Federal Reserve district election of Board Governors and Chair/Vice Chair, or shorter renewable statutory mandates. | **Federal statute** (`Congressional amendment to Section 10 of the Federal Reserve Act`). | **Central Bank Independence literature (Kydland & Prescott 1977, Barro & Gordon 1983, Brookings, St. Louis Fed):** Insulating monetary policy from short-term electoral cycles limits political pressure for pre-election rate cuts and inflation. **Accountability literature (Peter Conti-Brown, Levy Institute, Rosa Lastra):** Few governors actually serve full `14-year` terms, increasing executive turnover, and unelected central bankers make decisions with major distributional effects across employment, credit, and asset prices. |
+All empirical findings, institutional benchmarks, and trade-offs below are attributed directly to cited economic, legal, and demographic sources (read 2026-12-01).
 
 ---
 
-## 2. Branch Term Lengths & Term Limits Research
+## 1. Locked Parameters Register (Zero Ranges)
 
-Currently, the **22nd Amendment** limits only the **President** (`two 4-year terms`), while **Congress** has no federal term limits (*U.S. Term Limits, Inc. v. Thornton*, 1995) and **Article III judges** hold life tenure.
-
-| Office | Current Term & Limit | Key Reform Models Cited in Scholarship | Empirical & Constitutional Notes (Read 2026-12-01) |
-|---|---|---|---|
-| **U.S. President** | `4-year` term, max `2` terms (`22nd Amendment`). | **Option A:** Retain two `4-year` terms (`8 yrs` max).<br>**Option B:** Single nonrenewable **`6-year` term** (20th-century Fund for the Study of Presidential and Congressional Terms). | **For single 6-year term:** Frees executives from reelection campaigning to address long-term fiscal and structural issues. **Against:** Eliminates reelection accountability and risks immediate "lame-duck" status (`Seattle Journal / Constitution Center` literature). |
-| **U.S. House of Representatives** | `2-year` term, **no term limit**. | **Cycle options:** Keep `2 years` or synchronize to `4 years`.<br>**Cap models:** `3 to 6` terms (`6 to 12 years` max) via `Art. V` amendment. | **NCSL Joint Project on Term Limits & state studies (`Thad Kousser`, Missouri / MOST Policy):** Term limits guarantee open-seat turnover and weaken seniority control, while reducing internal legislative expertise and shifting policy reliance toward unelected staffers, lobbyists, and executive agencies. Demographic diversity did not automatically rise solely from term limits. |
-| **U.S. Senate** | `6-year` staggered term, **no term limit**. | **Cap models:** `2` terms (`12 years` max) via `Art. V` amendment, matching 12-year cumulative congressional proposals (`Richard Epstein`). | Pairs a continuous alternating one-third election cycle with mandatory rotation in office, sharing the same NCSL-documented trade-off between anti-entrenchment turnover and committee/budgetary institutional memory. |
-| **Federal Judges & Supreme Court** | `"good Behaviour"` (lifetime tenure, `Art. III`). | **18-Year Staggered Active Terms** (Presidential Commission on the Supreme Court 2021, Brennan Center, National Constitution Center) with transition to **Senior Status**; or state-style `6 to 12 year` fixed/retention terms. | **Senior-status model:** Ensures one regular appointment every `2 years` (`2` per `4-year` presidential term), eliminates strategic retirements and health/mortality lotteries, and avoids `Art. III` conflict by keeping retired justices in senior federal service. Direct fixed/elected judicial terms require an `Art. V` amendment. |
-| **Federal Reserve Governors & Chairs** | `14-year` Governor term, `4-year` Chair term (`12 U.S.C. § 241`). | Synchronize shorter fixed terms (e.g. `6 to 8 years`) with statutory renewal rules or direct election + recall/removal clarity. | Modifiable by act of Congress without constitutional amendment; balances rapid democratic feedback against monetary-policy credibility and bond-market inflation expectations. |
+| Office / System | Selection Method | Term Length | Term Cap | Lifetime Cap | Governing Authority |
+|---|---|---|---|---|---|
+| **U.S. President** | Direct national popular vote (`1` voter = `1` vote) | **`4` years** | **`2` terms** | **`8` years** | `Article V` amendment (replaces `Art. II` Electoral College) |
+| **U.S. House of Representatives (`435` seats)** | Direct rectangular-district vote (`50%` elected every `2` yrs) | **`4` years** | **`3` terms** | **`12` years** | `Article V` amendment (`U.S. Term Limits v. Thornton`, 1995) |
+| **U.S. Senate (`100` seats)** | Direct statewide vote (`1` seat per state every `2` yrs) | **`4` years** | **`3` terms** | **`12` years** | `Article V` amendment (`17th Amendment` updated) |
+| **U.S. Supreme Court (`9` Justices)** | Direct national nonpartisan popular vote | **`12` years** | **`1` term** | **`12` years** | `Article V` amendment (replaces `Art. III` life tenure) |
+| **Federal Appellate & District Judges** | Direct circuit or district nonpartisan popular vote | **`12` years** | **`1` term** | **`12` years** | `Article V` amendment |
+| **Federal Reserve Board (`7` Governors)** | Direct national nonpartisan popular vote | **`8` years** | **`1` term** | **`8` years** | Federal statute amending `12 U.S.C. Sec. 241` |
+| **Federal Reserve Chair & Vice Chair** | Direct popular ballot (elected from Board seats) | **`4` years** | **`2` terms** | **`8` years** | Federal statute amending `12 U.S.C. Sec. 241` |
+| **Congressional Redistricting** | Axis-aligned rectangular partition | **`10` years** | `0` mid-decade | Census-pinned | State `Art. V` initiative / federal statute |
 
 ---
 
-## 3. Zero Gerrymandering: Square & Rectangular Algorithmic Districting
+## 2. Reasoning & Source-Attributed Institutional Trade-Offs
 
-After *Rucho v. Common Cause* (`2019`) held partisan gerrymandering nonjusticiable in federal courts, anti-gerrymandering reform shifted to state commissions (such as **Colorado Amendments Y and Z**, 2018) and deterministic mathematical algorithms.
+- **Unified `4`-Year Electoral Clock (`President`, `House`, `Senate`):** Synchronizing congressional cycles onto **`4`-year staggered terms** (matching OECD parliamentary intervals of `4 to 5` years) replaces the current `2 / 4 / 6`-year mismatch, eliminates perpetual `24`-month House fundraising cycles, and ensures half of the House (`218` / `217` seats) and `1` Senator per state face voters every **`2` years**. Setting a **`12`-year cumulative cap (`3` terms)** balances rotation in office against findings from the **National Conference of State Legislatures (NCSL)** and **Thad Kousser** that sharp **`6`-year** state legislative caps erode budgetary expertise and shift power toward unelected staff and lobbyists. Direct popular presidential voting adopts equal-weight voter arguments advanced by the **Brennan Center** and **ACS**, whereas **Cato Institute** and **Harvard Law** analyses defend the Electoral College for incentivizing multi-state geographic coalitions.
+- **Judiciary (`12`-Year Single Non-Renewable Term & Direct Nonpartisan Ballot):** A single **`12`-year** non-renewable term mirrors the **German Federal Constitutional Court (*Bundesverfassungsgericht*)** (`12`-year single term, comparative benchmark alongside `18`-year active senior-status proposals examined by the **2021 Presidential Commission on the Supreme Court**). Non-renewability removes any temptation for sitting judges to alter rulings ahead of a retention campaign. Moving federal judges to direct nonpartisan elections requires an **`Article V`** amendment (`Art. III` life tenure during `"good Behaviour"`) and engages a documented empirical trade-off: **Brennan Center** and **American Bar Association** studies link contested judicial races to multi-million-dollar PAC spending, while **NYU Law Review** data notes even nonpartisan retention votes show pre-election behavioral shifts when judges seek subsequent terms (`1`-term non-renewable design eliminates re-election pressure).
+- **Federal Reserve Board (`8`-Year Non-Renewable Governor, `4`-Year x `2` Chair, Directly Elected):** An **`8`-year** non-renewable Governor term aligns with the **European Central Bank (`8`-year non-renewable)** and **Bank of England (`8`-year max)** comparative governance benchmarks (surpassing the `5.5`-year global central-bank average tracked in **IMF / Central Banking** governance datasets). While **Kydland & Prescott (1977)**, **Barro & Gordon (1983)**, and **St. Louis Fed** research warn that electoral rate pressure risks inflation, legal historian **Peter Conti-Brown** demonstrates that few U.S. Fed Governors actually finish `14`-year statutory terms today, and **Levy Institute / Brookings** accountability scholarship highlights the distributional weight of rate policy on wages, credit, and employment. Congress can enact Fed electoral and term changes by amending **Section 10 of the Federal Reserve Act (`12 U.S.C. Sec. 241`)**.
 
-### Applied Test on Colorado's `8` Congressional Districts (`2020 U.S. Census PL 94-171`)
+---
 
-Using all **1,447 Census tracts** of Colorado (`5,773,714` residents; equal-population target **`721,714.25` per district**), an automated **Min-Max Aspect Ratio Rectangular Partition** (`axis-aligned North/South and East/West cuts only, terminating solely on Colorado's state borders`) produces **`8` pure rectangles** with a **maximum aspect ratio of `2.20x`** and **`< 0.34%` tract-level population deviation** (`<= 1` person at Census-block granularity):
+## 3. Zero-Gerrymandering Rectangular Districting Rules
 
-| District | Census Population (`2020`) | Deviation vs `721,714` | Bounds `[Lon W, E] x [Lat S, N]` | Approx Dimensions & Shape |
+| Exact Rule Parameter | Locked Value | Verification on Colorado `2020 U.S. Census PL 94-171` |
+|---|---|---|
+| **Colorado Congressional Districts** | **`8`** | `5,773,714` residents (`721,714` target for `6` districts, `721,715` for `2` districts) |
+| **U.S. House Total** | **`435`** across **`50`** states | Single-district states keep state border, multi-district states split recursively |
+| **Interior Boundary Angle** | **`90°`** (exact N/S or E/W cuts) | Interior lines terminate solely at state borders or perpendicular split intersections |
+| **Maximum Aspect Ratio Cap** | **`2.50:1`** (`length : width`) | All `8` Colorado districts achieved **`<= 2.20:1`** (`R8` NE Plains square is **`1.00:1`**) |
+| **Population Deviation Cap** | **`1` person** (`0.0001%` at block snap) | Tract-level prototype already achieved **`< 0.34%`** deviation (`719,561` to `724,120`) |
+| **Redraw Cadence** | **`10` years** (`0` mid-decade redraws) | Triggered strictly by each decennial U.S. Census |
+
+| District | Census Population (`2020`) | Deviation vs `721,714` | Bounds `[Lon W, E] x [Lat S, N]` | Approx Dimensions & Aspect |
 |---|---|---|---|---|
-| **R1 (Western Slope / Mountains)** | `720,771` | `-943` | `[-109.050, -105.362] x [37.000, 41.000]` | `198.2 x 276.0 mi` (`1.39x` rectangle) |
-| **R2 (Southern CO / Springs / Pueblo)** | `720,855` | `-859` | `[-105.362, -102.050] x [37.000, 38.902]` | `180.7 x 131.2 mi` (`1.38x` rectangle) |
-| **R3 (South Front Range / Foothills)** | `723,371` | `+1,657` | `[-105.362, -104.771] x [38.902, 39.619]` | `31.7 x 49.5 mi` (`1.56x` rectangle) |
-| **R4 (West Metro / Jeffco-Boulder S)** | `720,162` | `-1,552` | `[-105.362, -105.046] x [39.619, 40.008]` | `16.8 x 26.8 mi` (`1.60x` rectangle) |
-| **R5 (Core Denver / Aurora South)** | `724,120` | `+2,406` | `[-105.046, -104.771] x [39.619, 39.746]` | `14.6 x 8.7 mi` (`1.68x` rectangle) |
-| **R6 (North Metro / Adams-Denver N)** | `720,956` | `-758` | `[-105.046, -104.771] x [39.746, 40.008]` | `14.6 x 18.1 mi` (`1.24x` rectangle) |
-| **R7 (North Front Range / Boulder N / FoCo)** | `719,561` | `-2,153` | `[-105.362, -104.771] x [40.008, 41.000]` | `31.1 x 68.4 mi` (`2.20x` rectangle) |
-| **R8 (Northeast Plains Square)** | `723,918` | `+2,204` | `[-104.771, -102.050] x [38.902, 41.000]` | **`144.3 x 144.8 mi` (`1.00x` square)** |
+| **R1 (Western Slope & Mountains)** | `720,771` | `-943` | `[-109.050, -105.362] x [37.000, 41.000]` | `198.2 x 276.0 mi` (`1.39:1`) |
+| **R2 (Southern CO / Springs / Pueblo)** | `720,855` | `-859` | `[-105.362, -102.050] x [37.000, 38.902]` | `180.7 x 131.2 mi` (`1.38:1`) |
+| **R3 (South Front Range / Foothills)** | `723,371` | `+1,657` | `[-105.362, -104.771] x [38.902, 39.619]` | `31.7 x 49.5 mi` (`1.56:1`) |
+| **R4 (West Metro / Jeffco-Boulder S)** | `720,162` | `-1,552` | `[-105.362, -105.046] x [39.619, 40.008]` | `16.8 x 26.8 mi` (`1.60:1`) |
+| **R5 (Core Denver / Aurora South)** | `724,120` | `+2,406` | `[-105.046, -104.771] x [39.619, 39.746]` | `14.6 x 8.7 mi` (`1.68:1`) |
+| **R6 (North Metro / Adams-Denver N)** | `720,956` | `-758` | `[-105.046, -104.771] x [39.746, 40.008]` | `14.6 x 18.1 mi` (`1.24:1`) |
+| **R7 (North Front Range / Boulder N / FoCo)** | `719,561` | `-2,153` | `[-105.362, -104.771] x [40.008, 41.000]` | `31.1 x 68.4 mi` (`2.20:1`) |
+| **R8 (Northeast Plains Square)** | `723,918` | `+2,204` | `[-104.771, -102.050] x [38.902, 41.000]` | **`144.3 x 144.8 mi` (`1.00:1`)** |
 
-*National Scaling Note:* The same recursive rectangular algorithm scales across all **`435` U.S. House districts** inside any state's boundary (`1`-district states use the full state footprint, while multi-district states split recursively down to block-level `+/- 1` person equality). Note that if combined with the `104.05°W` Square Colorado study, `5,639,613` of `5,773,714` Colorado residents (`97.68%`) live west of `104.05°W`.
-
-### Method Comparison & Legal Constraints (`Voting Rights Act` & State Borders)
-
-| Criterion | **Axis-Aligned Rectangular Partition** | **Shortest Splitline (Warren Smith)** | **Census-Block Voronoi (`Brian Olson`)** | **Independent Commissions (`CO Amend. Y & Z`)** |
-|---|---|---|---|---|
-| **Bias & Deterministic Math** | `0%` human map discretion; visual square/rectangle inspection. | `0%` human map discretion; straight-line population bisection. | `0%` human discretion; minimizes average distance to district center. | Citizen commission (`4D, 4R, 4I`) bound by statutory criteria. |
-| **Boundary Shape** | Pure N/S & E/W rectangles stopping only at state borders. | Convex polygons & triangles (may angle diagonally). | Smooth compact clusters aligned to census-block streets. | Follows county/city lines where possible. |
-| **Known Trade-Offs (Sources)** | Cannot adjust for mountain ridges, municipal splits, or VRA Section 2 districts (`CO Amend. Y/Z` vs pure math). | Can bisect cities arbitrarily (`rangevoting.org` / Washington Post). | Higher shape complexity near dense corridors (`bdistricting.com`). | Exposed to public lobbying over "competitiveness" weights (`CO 2021` litigation). |
-| **Federal Civil Rights Gate** | Under **Section 2 of the Voting Rights Act** (*Thornburg v. Gingles*), blind geometric algorithms face legal challenges if they crack compact protected minority communities (`Washington Post`). Any federal or state rollout must state explicitly whether geometric determinism supersedes or incorporates VRA Section 2 checks. |
+*Trade-Off & Civil Rights Disclosure (`Rucho v. Common Cause` 2019, `Colorado Amendments Y & Z`, `Voting Rights Act Section 2`):* Deterministic rectangular math removes 100% of human partisan map-drawing discretion. However, *Washington Post* and Voting Rights Act Section 2 (*Thornburg v. Gingles*) analyses note that pure geometry ignores mountain ridges, splits cities and counties, and can dilute compact protected minority voting blocks, requiring explicit statutory resolution alongside `CO Amendments Y & Z`. (Note: under the `104.05°W` Square Colorado study, `5,639,613` of `5,773,714` Coloradans, or **`97.68%`**, reside west of `104.05°W`.)
