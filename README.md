@@ -29,6 +29,11 @@ flowchart LR
 - **Compute Campuses (`Colorado-Compute/colorado-compute-campuses`):** Open-source blueprints for Solar, Geothermal (Planetary), and Star (Fusion) compute campuses.
 - **Public Website (`Colorado-Compute/colorado-compute-website`):** Astro site, `/compute/`, and Cloudflare Worker.
 
+### Exploratory Structural & Tax Briefs
+
+- [`policies/governance_and_rectangular_districts.md`](policies/governance_and_rectangular_districts.md): Federal direct-election models, branch term limits research, and Colorado 8-district rectangular partitioning (`2020 Census PL 94-171`).
+- [`policies/one_tax_on_land.md`](policies/one_tax_on_land.md): Domicile-neutral Land Value Tax proposal replacing income, corporate, sales, and building taxes.
+
 ## License & Legal Notice
 
 All policy documents and text here are released under [CC0 1.0](LICENSE) into the public domain, and code/scripts are dual-licensed `CC0-1.0 OR 0BSD` ([0BSD](LICENSES/0BSD.txt)).
