@@ -1,6 +1,6 @@
 # One Tax on Land (Locked Public Specification)
 
-**Policy Status:** Locked Working Draft Specification (canonical formula & decisions synced from `02_framework/one_tax_on_land.md`, updated `2026-12-01`).
+**Policy Status:** Locked Working Draft Specification (canonical formula & decisions synchronized for public review, updated `2026-12-01`).
 
 ## 1. Locked Parameters Register (Zero Ranges)
 
@@ -9,7 +9,7 @@
 | **Land Fee Formula** | `bill = sq ft * 0.0000107 * (density)^1.4` | Deterministic universal calculation across all `1,447` Colorado tracts |
 | **Constant (`K`)** | **`0.0000107`** | Pinned in `one_tax.ts` and `one-tax.test.ts` to fund Colorado's full state and local tax base |
 | **Density Exponent (`E`)** | **`1.4`** | Pinned super-linear urbanization factor concentrating load on high-density urban cores |
-| **Modeled Annual Yield** | **`$40,892,996,040`** (`$40.89B`) | Computed across `1,447` Census tracts vs `~$20.0B` state (`LCS June 2026`) + `~$15.3B` local property (`DPT 54th`) + local sales |
+| **Modeled Annual Yield** | **`$40,892,996,054`** (`$40.89B`) | Exact `one_tax.ts` total over `co.topo.json` (`1,447` tracts) vs `$19.97B` state (`$17.01B` GF + `$2.96B` TABOR, `LCS June 2026`) + `$15.3B` local property (`DPT 54th`) + local sales |
 | **State Income & Corporate Tax** | **`0.00%`** | Eliminates Colorado's `4.40%` individual and `4.40%` corporate income taxes |
 | **State & Local Sales Taxes** | **`0.00%`** | Eliminates Colorado's `2.90%` state sales tax and all municipal/county sales taxes |
 | **Building & Improvement Tax** | **`0.00%`** | Shifts 100% of local property burden off structures onto underlying land |
@@ -28,7 +28,7 @@
 | **Downtown Core** (e.g., Denver central tract) | `20,000` | **`$489,681`** | `1.2-acre` lot pays **`$587,618/yr`** whether empty parking lot or `350` homes (`$1,679/home`) |
 | **Denver County Total** (`97,968` acres) | Urban composite | Blended | **`$7.81B/yr`** across `715,522` residents |
 | **Suburban Residential** | `2,996` | **`$34,327`** | `0.25-acre` suburban lot pays **`$8,582/yr`** |
-| **No-Resident Airport Tract (DIA)** | Neighbor-borrowed | **`~$332`** | `8` zero-population tracts mechanically borrow adjacent tracts' resident/land density |
+| **No-Resident Airport Tract (DIA)** | Neighbor-borrowed (`109.11/sq mi`) | **`$332.26`** | `8` zero-population tracts mechanically borrow adjacent tracts' resident/land density |
 | **Ranch / Agricultural Ground** | `3` | **`$2.17`** | `5,000-acre` ranch pays **`$10,850/yr`** |
 
 ---
@@ -39,7 +39,7 @@ Under Colorado's current `4.40%` income tax, founders and investors who shift le
 
 1. ***In Rem* Parcel Situs (`100%` Location-Bound):** Tax obligation attaches strictly to holding land inside Colorado (`county parcel square footage`), never personal residency, citizenship, or LLC domicile. A Texas, Delaware, or out-of-state owner, REIT, or trust holding Colorado homes, commercial buildings, compute campuses, or vacant lots pays the **exact same per-acre rate** as a Colorado resident (`0` homestead exemption, `0` nonresident deduction).
 2. **`0.00%` Income & `0.00%` Sales Tax Inside Colorado:** Workers, founders, and families living, hiring, and building in Colorado pay **`$0` state income tax** on salaries, equity, or profits and **`$0` sales tax** on purchases, matching zero-income-tax states without leaving Colorado.
-3. **Constitutional Scope Note:** Remote income earned outside Colorado with zero owned or leased Colorado land incurs `$0` Colorado levy, while any physical residential, commercial, or campus footprint on Colorado ground pays its exact formula share.
+3. **Constitutional Scope Note:** Remote income earned outside Colorado with zero owned Colorado land incurs `$0` Colorado levy, while any physical residential, commercial, or campus parcel owned on Colorado ground pays its exact formula share.
 
 ---
 
