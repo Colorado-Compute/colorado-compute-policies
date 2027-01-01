@@ -24,7 +24,7 @@ flowchart LR
 | [`policies/courts_speed_and_solo_llc.md`](policies/courts_speed_and_solo_llc.md) | Civil court speed, early ADR, and `C.R.S. § 13-1-127` solo-LLC *pro se* | Docket timeline and `$15,000` cap calculator |
 | [`policies/contradictory_law_audit.md`](policies/contradictory_law_audit.md) | Open-source audit of ~154,964 Colorado rules and statutes | Conflict diff graph and Statutory Revision feed |
 | [`policies/square_colorado_analysis.md`](policies/square_colorado_analysis.md) | Make Colorado Square (`~104°03'W`) constitutional and energy trade-offs | Border, county fiscal, and Power Pathway map |
-| [`policies/solar_calendar_reform.md`](policies/solar_calendar_reform.md) | Finalized **Holocene Earth Calendar** (`11,726`, `Dawn` to `Spark`, lunar days, Light Side default vs Roman Empire opt-in) | Dual-calendar converter, 12x31 matrix, and Meeus equinox/lunar verification |
+| [`policies/solar_calendar_reform.md`](policies/solar_calendar_reform.md) | Finalized **Holocene Earth Calendar** (`11,726`, `Monena` to `Dodena`, lunar days, Light Side default vs Roman Empire opt-in) | Dual-calendar converter, 12x31 matrix, and Meeus equinox/lunar verification |
 
 ## Related Repositories
 
