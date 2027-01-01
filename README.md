@@ -28,6 +28,7 @@ flowchart LR
 
 ## Related Repositories
 
+- **Holocene Earth Calendar (`Colorado-Compute/holocene-earth-calendar`):** Standalone public open-source library (`Apache-2.0` code, `CC0-1.0` spec), interactive converter ([live site](https://colorado-compute.github.io/holocene-earth-calendar/)), and RFC 5545 `.ics` feeds ([dates](https://colorado-compute.github.io/holocene-earth-calendar/feeds/holocene-earth-dates.ics), [physical forces](https://colorado-compute.github.io/holocene-earth-calendar/feeds/holocene-physical-forces.ics)).
 - **Compute Campuses (`Colorado-Compute/colorado-compute-campuses`):** Open-source blueprints for Solar, Geothermal (Planetary), and Star (Fusion) compute campuses.
 - **Public Website (`Colorado-Compute/colorado-compute-website`):** Astro site, `/compute/`, and Cloudflare Worker.
 
