@@ -54,10 +54,10 @@ Named via natural haplology and syncope over Greek cardinal roots plus *men* ("m
 
 ## 3. Five External Physical Forces Modeled
 
-1. **Light (Primary Driver, `~400,000x` Moon irradiance):** Earth's `24h` spin computed from the observer's local latitude (no hardcoded hemisphere) plus exact USNO/Meeus synodic lunar phases (`New`, `First`, `Full`, `Last`) tracking the Casiraghi et al. (2021) pre-Full-Moon evening moonlight sleep shift (`Glow 4-6` through `Full`).
-2. **Temperature Lag:** Mid-latitude continental lag (`+30 to 45d` warm peak, `+30 to 60d` cool peak), flipping cleanly between Northern and Southern Hemispheres.
-3. **Gravity and Solid-Earth Crustal Tides:** Quadrupole tidal superposition (Moon `1.000x` with `27.55455d` perigee `+/- 40%`, Sun `0.460x` with `+/- 11%` perihelion, `30 to 55 cm` crust tide) isolating local peak Perigean King Tides. Daily planetary tides (`M/r^3` relative to Moon) are honestly audited as sub-micron (`Venus 5.29e-5x` at inferior conjunction `0.277 AU`, `Jupiter 5.92e-6x` mean opposition, `Saturn 2.11e-7x` mean opposition).
-4. **Geomagnetic / Solar Wind:** Russell & McPherron (1973) `~2x` equinox reconnection peaks plus `27.275d` Carrington solar rotation (Solar Cycle 25 descending).
+1. **Light (Primary Driver, `~400,000x` Moon irradiance):** Earth's `24h` spin computed from the observer's local latitude (reference presets: **`Boulder`** at `40.0 deg N, 105.3 deg W` and **`Null Island`** at `0.0 deg N, 0.0 deg E`, NOAA weather buoy **Station 13010 (Soul)**, `12h 07m` year-round daylight with `90.0 deg` equinox zenith) plus live **Jean Meeus Ch. 49** synodic lunar phases (`New`, `First`, `Full`, `Last`, `<= 2 min` accuracy vs USNO). The **Moonlight Wave** highlights the exact `5`-night pre-Full-Moon evening window (`[Full-4 .. Full]`, Casiraghi et al. 2021 *Science Advances*) ending cleanly on every Full Moon.
+2. **Temperature Lag:** Mid-latitude continental lag (`+30 to 45d` warm peak, `+30 to 60d` cool peak), flipping cleanly between Northern and Southern Hemispheres (equatorial semi-annual wave at Null Island).
+3. **Gravity, Eclipses, and Solid-Earth Crustal Tides:** Quadrupole tidal superposition (Moon `1.000x` with `27.55455d` perigee `+/- 40%`, Sun `0.460x` with `+/- 11%` perihelion, `30 to 55 cm` crust tide) isolating local peak Perigean King Tides (`>= 1.56x` Moon). Verified **NASA GSFC `2026-2027` eclipses** (`2026-08-12` total solar, `2026-08-28` `93%` partial lunar `mag 0.9319`, `2027-02-06` `93%` annular solar, `2027-02-20` penumbral lunar, `2027-07-18` penumbral lunar graze, `2027-08-02` `6m 23s` total solar, `2027-08-17` penumbral lunar) and **USNO apsides** (`2026-01-03` & `2027-01-03` perihelion, `2026-07-06` & `2027-07-05` aphelion). Daily planetary tides (`M/r^3` relative to Moon) are honestly audited as sub-micron (`Venus 5.29e-5x`, `Jupiter 5.92e-6x`, `Saturn 2.11e-7x`).
+4. **Geomagnetic / Solar Wind:** Russell & McPherron (1973) `~2x` equinox reconnection peaks (`cos^2(lambda) >= 0.80`, `+/- 26.6 deg` around `0 deg` Northward Equinox and `180 deg` Southward Equinox) plus `27.275d` Carrington solar rotation. Rendered as an independent bottom Bluebird bar (`#0568A4`) so all 4 layers (`Moons`, `Forces`, `Moonlight`, `Geo`) compose simultaneously with zero hidden days.
 5. **Galactic / Universal Context:** Deep-time anchors: Earth `4.543 Gyr`, Solar System CAIs `4.567 Gyr`, Universe `13.787 +/- 0.020 Gyr` (Planck 2018), Galactic Core (`Sgr A*`) ecliptic longitude within `2.77 deg` of `2026` South Solstice (`3.15 deg` J2000; `6.25 deg` 3D angular separation at `b = -5.61 deg`). Human-origin context follows the Pan-African consensus (Jebel Irhoud `31.9 deg N, 8.9 deg W` ~`315 ka`, East African Rift `35-40 deg E` ~`233 ka`, Göbekli Tepe `37.2 deg N, 38.9 deg E` ~`9600 BCE`).
 
 ---
@@ -85,6 +85,7 @@ Named via natural haplology and syncope over Greek cardinal roots plus *men* ("m
 | `2026-09-22` | `D187` | **`Glow 4, Heptena 1, 11726`** | Opening day of `Heptena` (Southward Equinox `2026-09-23 00:05 UTC`) |
 | `2026-12-21` | `D277` | **`Glow 4, Decena 1, 11726`** | South Solstice (`20:50 UTC`), Sgr A* axis, `Decena` = `29d` (Perihelion) |
 | `2026-12-31` | `D287` | **`Still 1, Decena 11, 11726`** | Last Quarter was `2026-12-30 18:59 UTC` (`Decena 10`) |
+| `2027-01-01` | `D288` | **`Still 2, Decena 12, 11726`** | New year in Roman Empire `2027` compatibility view (all 4 layers overlaid) |
 | `2027-03-20` | `D001` | **`Glow 5, Monena 1, 11727`** | Leap-year Northward Equinox (`20:25 UTC`); `11727` has `366d` (`Monena 31`) |
 | `2028-03-19` | `D366` | **`Still 2, Dodena 30, 11727`** | Final day of UTC leap year `11727` (`Dodena` = `30d`) |
 
@@ -93,5 +94,5 @@ Named via natural haplology and syncope over Greek cardinal roots plus *men* ("m
 ## 6. Pragmatic Dual-Calendar Compatibility & Rollout
 
 1. **Default Light Side Display (`HEC`):** Public portals, Colorado Compute tools (`/compute/`), Calendriel, and Assistwen default to the **Holocene Earth Calendar** in Light Side styling, using the global `UTC` leap-year clock and local device midnight rollover.
-2. **Opt-In Dark Side Compatibility (`REC` / ISO 8601):** Contracts, interstate settlement, federal statutory references, and external recipients retain **Roman Empire Calendar / ISO 8601** access behind an explicit toggle (`Holocene Earth` / `Roman Empire`) under **U.S. Const. Art. I, Sec. 8**.
+2. **Opt-In Dark Side Compatibility (`REC` / ISO 8601):** Contracts, interstate settlement, federal statutory references, and external recipients retain **Roman Empire Calendar (`2027` going forward) / ISO 8601** access behind an explicit toggle (`Holocene Earth` / `Roman Empire`) under **U.S. Const. Art. I, Sec. 8**, displaying the exact same live physical layers (`Moons`, `Forces`, `Moonlight`, `Geo`) for context.
 3. **Open Standards Registration:** Register `u-ca-holoearth` alongside deterministic zero-dependency TypeScript converters (`CC0-1.0 OR 0BSD`).
